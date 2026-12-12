@@ -2,7 +2,7 @@
 kotlin = "2.5.0"
 kotlinx-coroutines = "1.11.0"
 
-androidGradlePlugin = "9.5.1"
+androidGradlePlugin = "9.5.3"
 koin = "4.2.2"
 koinComposeMultiplatform = "4.2.2"
 apollo = "5.2.0"
@@ -14,11 +14,11 @@ androidx-navigation = "2.10.0"
 androidx-lifecycle = "2.11.0"
 horologist = "0.7.15"
 wearCompose = "1.6.2"
-composeMultiplatform = "1.12.2"
+composeMultiplatform = "1.13.0"
 composeWindowSize = "0.5.0"
 
 junit = "4.13.2"
-robolectric = "4.17"
+robolectric = "4.18.1"
 androidxTestCore = "1.7.0"
 
 minSdk = "24"
