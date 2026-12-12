@@ -14,7 +14,7 @@ androidx-navigation = "2.10.0"
 androidx-lifecycle = "2.11.0"
 horologist = "0.7.15"
 wearCompose = "1.6.2"
-composeMultiplatform = "1.12.2"
+composeMultiplatform = "1.13.0"
 composeWindowSize = "0.5.0"
 
 junit = "4.13.2"
